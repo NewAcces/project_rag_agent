@@ -1,0 +1,18 @@
+# 核心 RAG 框架
+llama-index
+langchain
+
+# 向量數據庫 (如果使用 ChromaDB)
+chromadb
+
+# Excel 讀取依賴
+openpyxl
+xlrd
+
+# 通義千問 (DashScope) 專用集成包
+dashscope
+llama-index-llms-dashscope
+llama-index-embeddings-dashscope
+
+# 其他可能需要的
+pydantic

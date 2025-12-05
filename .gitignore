@@ -1,0 +1,15 @@
+# 忽略 Python 相關
+__pycache__/
+*.pyc
+venv/
+.env
+
+# 忽略操作系統文件
+.DS_Store
+
+# 忽略 LlamaIndex 數據庫文件
+# 這是您最大的文件，不應提交到 Git 倉庫
+data/vector_store/
+
+# 忽略日誌
+*.log
